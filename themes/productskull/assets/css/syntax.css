@@ -1,0 +1,64 @@
+/* Chroma syntax highlighting — loaded only when page has a code block.
+   Uses the "monokai" palette. Works in both light and dark mode. */
+
+.chroma { background: var(--code-bg); color: var(--code-text); }
+.chroma .err { color: #f92672; }
+.chroma .k  { color: #66d9ef; font-style: italic; }
+.chroma .kc { color: #66d9ef; }
+.chroma .kd { color: #66d9ef; font-style: italic; }
+.chroma .kn { color: #f92672; }
+.chroma .kp { color: #66d9ef; }
+.chroma .kr { color: #66d9ef; font-style: italic; }
+.chroma .kt { color: #66d9ef; }
+.chroma .n  { color: #f8f8f2; }
+.chroma .na { color: #a6e22e; }
+.chroma .nb { color: #f8f8f2; }
+.chroma .nc { color: #a6e22e; }
+.chroma .nd { color: #a6e22e; }
+.chroma .ni { color: #f8f8f2; }
+.chroma .ne { color: #a6e22e; }
+.chroma .nf { color: #a6e22e; }
+.chroma .nl { color: #f8f8f2; }
+.chroma .nn { color: #f8f8f2; }
+.chroma .nx { color: #a6e22e; }
+.chroma .py { color: #f8f8f2; }
+.chroma .nt { color: #f92672; }
+.chroma .nv { color: #f8f8f2; }
+.chroma .vc { color: #f8f8f2; }
+.chroma .vg { color: #f8f8f2; }
+.chroma .vi { color: #f8f8f2; }
+.chroma .vm { color: #f8f8f2; }
+.chroma .s  { color: #e6db74; }
+.chroma .sa { color: #e6db74; }
+.chroma .sb { color: #e6db74; }
+.chroma .sc { color: #e6db74; }
+.chroma .dl { color: #e6db74; }
+.chroma .sd { color: #e6db74; }
+.chroma .s2 { color: #e6db74; }
+.chroma .se { color: #ae81ff; }
+.chroma .sh { color: #e6db74; }
+.chroma .si { color: #e6db74; }
+.chroma .sx { color: #e6db74; }
+.chroma .sr { color: #e6db74; }
+.chroma .s1 { color: #e6db74; }
+.chroma .ss { color: #e6db74; }
+.chroma .m  { color: #ae81ff; }
+.chroma .mb { color: #ae81ff; }
+.chroma .mf { color: #ae81ff; }
+.chroma .mh { color: #ae81ff; }
+.chroma .mi { color: #ae81ff; }
+.chroma .il { color: #ae81ff; }
+.chroma .mo { color: #ae81ff; }
+.chroma .o  { color: #f92672; }
+.chroma .ow { color: #f92672; }
+.chroma .c  { color: #75715e; }
+.chroma .ch { color: #75715e; }
+.chroma .cm { color: #75715e; }
+.chroma .c1 { color: #75715e; }
+.chroma .cs { color: #75715e; }
+.chroma .cp { color: #75715e; }
+.chroma .cpf { color: #75715e; }
+.chroma .ge { font-style: italic; }
+.chroma .gs { font-weight: bold; }
+.chroma .p  { color: #f8f8f2; }
+.chroma .w  { color: #f8f8f2; }

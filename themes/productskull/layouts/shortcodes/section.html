@@ -1,0 +1,9 @@
+{{/* A full-width band. Inner content is markdown ({{% section %}}). */}}
+<section class="section{{ if eq (.Get "tint") "true" }} section-tint{{ end }}"{{ with .Get "id" }} id="{{ . }}"{{ end }}>
+  <div class="wrap-wide">
+    {{ with .Get "eyebrow" }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    {{ with .Get "title" }}<h2 class="section-heading">{{ . }}</h2>{{ end }}
+    {{ with .Get "lead" }}<p class="section-lead">{{ . | markdownify }}</p>{{ end }}
+    {{ .Inner }}
+  </div>
+</section>

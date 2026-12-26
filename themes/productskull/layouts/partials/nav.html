@@ -1,0 +1,14 @@
+{{ $here := .RelPermalink }}
+{{ range .Site.Menus.main.ByWeight }}
+  {{ $active := or (eq $here .URL) (and (ne .URL "/") (hasPrefix $here .URL)) }}
+  <a href="{{ .URL }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ .Name }}</a>
+{{ end }}
+
+{{/* Language switcher: only shown while more than one language is enabled */}}
+{{ $currentLang := .Page.Language.Lang }}
+{{ range .Translations }}
+  <span class="nav-sep" aria-hidden="true">|</span>
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Label }}</a>
+{{ end }}
+
+<button id="theme-toggle" type="button" aria-label="{{ i18n "toggle-dark" }}">Dark</button>

@@ -1,0 +1,9 @@
+[[main]]
+  name = "Bregma"
+  url = "/bregma/"
+  weight = 10
+
+[[main]]
+  name = "About"
+  url = "/about/"
+  weight = 30

@@ -1,0 +1,19 @@
+{{- /* A screenshot pair from a page bundle: <name>-light.png and <name>-dark.png, resized to webp.
+     Params: page, name, alt, caption, phone (bool), eager (bool), mode ("light" or "dark": that one image, whatever the theme).
+     Output has no indentation: it is also used inside markdown, where indented HTML becomes a code block. */ -}}
+{{- $w := cond (.phone | default false) "600x" "1600x" -}}
+{{- $light := .page.Resources.Get (printf "%s-light.png" .name) -}}
+{{- $dark := .page.Resources.Get (printf "%s-dark.png" .name) -}}
+{{- if not $light }}{{ errorf "shot: %s-light.png not found in %s" .name .page.File.Path }}{{ end -}}
+{{- $cls := "only-light" -}}
+{{- with .mode }}{{ $cls = "" }}{{ if eq . "dark" }}{{ $light = $dark }}{{ end }}{{ $dark = false }}{{ end -}}
+{{- $lazy := cond (.eager | default false) "" ` loading="lazy"` -}}
+<figure class="shot{{ if .phone }} is-phone{{ end }}"><div class="shot-frame">
+{{- with $light.Process (printf "resize %s webp q82" $w) -}}
+<img{{ with $cls }} class="{{ . }}"{{ end }} src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.alt }}"{{ $lazy | safeHTMLAttr }} decoding="async">
+{{- end -}}
+{{- with $dark }}{{ with .Process (printf "resize %s webp q82" $w) -}}
+<img class="only-dark" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.alt }}" loading="lazy" decoding="async">
+{{- end }}{{ end -}}
+</div>{{ with .caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>
+{{- /**/ -}}

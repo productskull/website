@@ -1,0 +1,18 @@
+locale = "en-US"
+label = "English"
+title = "Product Skull"
+weight = 1
+
+[params]
+  tagline = "Small tools for product managers"
+  description = "Small tools for product managers. The first one is Bregma: tasks, notes and a wiki with sources, in a folder on your own computer."
+  image = "/img/share.png"
+  madeWith = "Built with [Hugo](https://gohugo.io)"
+  dateFormat = "2 Jan 2006"
+  defaultAppearance = "auto"
+  hideUntranslated = false
+  [params.author]
+    name = "Seb Cachia"
+    email = "seb@froschlabs.com"
+  [params.social]
+    linkedin = "https://www.linkedin.com/in/sebcachia"

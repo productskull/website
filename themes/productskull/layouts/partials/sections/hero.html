@@ -1,0 +1,15 @@
+{{ $h := .hero }}
+<section class="hero" aria-label="Introduction">
+  <div class="wrap-wide">
+    {{ with $h.eyebrow }}<p class="hero-eyebrow">{{ . }}</p>{{ end }}
+    <h1>{{ $h.title | markdownify }}</h1>
+    {{ with $h.lead }}<p class="hero-lead">{{ . | markdownify }}</p>{{ end }}
+    {{ if or $h.cta_primary $h.cta_secondary }}
+      <div class="hero-actions">
+        {{ with $h.cta_primary }}<a href="{{ .url }}" class="btn btn-primary">{{ .label }}</a>{{ end }}
+        {{ with $h.cta_secondary }}<a href="{{ .url }}" class="btn btn-outline">{{ .label }}</a>{{ end }}
+      </div>
+    {{ end }}
+    {{ with $h.note }}<p class="hero-note">{{ . | markdownify }}</p>{{ end }}
+  </div>
+</section>

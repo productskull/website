@@ -1,0 +1,11 @@
+[skip-link]
+  other = "Skip to main content"
+
+[toggle-dark]
+  other = "Switch to dark mode"
+
+[toggle-light]
+  other = "Switch to light mode"
+
+[toggle-auto]
+  other = "Using system theme"

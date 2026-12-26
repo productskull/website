@@ -1,0 +1,6 @@
+{{/* Two columns, split at <!--split-->. flip="true" puts the second column first on wide screens. */}}
+{{ $parts := split .Inner "<!--split-->" }}
+<div class="split{{ if eq (.Get "flip") "true" }} flip{{ end }}">
+  <div class="split-copy">{{ index $parts 0 | safeHTML }}</div>
+  <div>{{ if gt (len $parts) 1 }}{{ index $parts 1 | safeHTML }}{{ end }}</div>
+</div>

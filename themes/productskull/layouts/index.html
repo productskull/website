@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{ with .Params.hero }}{{ partial "sections/hero.html" (dict "ctx" $ "hero" .) }}{{ end }}
+{{ with .Params.spotlight }}{{ partial "sections/spotlight.html" (dict "ctx" $ "spotlight" .) }}{{ end }}
+{{ end }}

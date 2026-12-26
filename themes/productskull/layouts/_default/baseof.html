@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="{{ with .Site.Language.Locale }}{{ . }}{{ else }}en-US{{ end }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#f2f7f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0f0d" media="(prefers-color-scheme: dark)">
+
+  {{- partial "theme-init.html" . -}}
+  {{- partial "favicon.html" . -}}
+
+  <title>{{- block "title" . }}{{ if .IsHome }}{{ .Site.Title }}{{ with .Site.Params.tagline }} | {{ . }}{{ end }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}{{- end }}</title>
+
+  {{- partial "seo.html" . -}}
+
+  <link rel="preload" href="{{ relURL "fonts/Geist-Variable.woff2" }}" as="font" type="font/woff2" crossorigin>
+  {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+
+  {{ if and .IsPage (strings.Contains .Content "<div class=\"highlight\"") }}
+    {{ $syntax := resources.Get "css/syntax.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $syntax.RelPermalink }}" integrity="{{ $syntax.Data.Integrity }}">
+  {{ end }}
+
+  {{- partial "custom_head.html" . -}}
+</head>
+
+<body>
+  <div class="accent-line" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">{{ i18n "skip-link" }}</a>
+
+  <header class="site-header">
+    {{- partial "header.html" . -}}
+  </header>
+
+  <main id="main-content"{{ if or .IsHome (eq .Type "bregma") }} class="is-landing"{{ end }}>
+    {{- block "main" . }}{{- end }}
+  </main>
+
+  <footer class="site-footer">
+    {{- partial "footer.html" . -}}
+  </footer>
+
+  {{ $js := resources.Get "js/theme-toggle.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+
+  {{- partial "custom_body.html" . -}}
+</body>
+</html>

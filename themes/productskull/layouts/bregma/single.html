@@ -1,0 +1,7 @@
+{{ define "main" }}
+{{ with .Params.hero }}{{ partial "sections/hero.html" (dict "ctx" $ "hero" .) }}{{ end }}
+<div class="wrap-wide" style="margin-bottom:3.5rem">
+  {{ with .Params.shot }}{{ partial "shot.html" (dict "page" $ "name" .name "alt" .alt "caption" .caption "eager" true) }}{{ end }}
+</div>
+{{ .Content }}
+{{ end }}

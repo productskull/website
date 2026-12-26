@@ -1,0 +1,10 @@
+<div class="wrap-wide">
+  <span class="footer-brand">
+    <img src="{{ relURL "img/favicon-32.png" }}" alt="" width="18" height="18">
+    © {{ now.Year }} {{ .Site.Params.author.name }}
+  </span>
+  <nav aria-label="Footer">
+    {{ with .Site.GetPage "/privacy" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    {{ with .Site.Params.social.linkedin }}<a href="{{ . }}" rel="me">LinkedIn</a>{{ end }}
+  </nav>
+</div>

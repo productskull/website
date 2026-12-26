@@ -1,0 +1,15 @@
+{{/* One product, one picture. Params: eyebrow, title, text, points, cta, image (a page bundle resource on .page) */}}
+{{ $s := .spotlight }}
+{{ $p := site.GetPage $s.page }}
+<section class="section section-tint" aria-labelledby="spotlight-title">
+  <div class="wrap-wide spotlight">
+    <div class="spotlight-copy">
+      {{ with $s.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+      <h2 class="section-heading" id="spotlight-title">{{ $s.title }}</h2>
+      {{ with $s.text }}<p>{{ . | markdownify }}</p>{{ end }}
+      {{ with $s.points }}<ul class="spotlight-points">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+      {{ with $s.cta }}<a class="btn btn-primary" href="{{ .url }}">{{ .label }}</a>{{ end }}
+    </div>
+    {{ with $p }}{{ partial "shot.html" (dict "page" . "name" $s.image "alt" $s.alt "eager" false) }}{{ end }}
+  </div>
+</section>

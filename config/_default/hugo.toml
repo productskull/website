@@ -1,0 +1,18 @@
+baseURL = "https://productskull.com"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+theme = "productskull"
+disableKinds = ["taxonomy", "term", "rss", "section"]
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+  [markup.goldmark.renderer]
+    unsafe = true
+
+[outputs]
+  home = ["HTML"]
+  page = ["HTML"]

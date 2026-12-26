@@ -1,0 +1,14 @@
+name = "Product Skull"
+description = "The Hugo theme of productskull.com: light and dark, no framework, nothing loaded from elsewhere."
+homepage = "https://productskull.com"
+
+tags = ["landing", "dark", "minimal", "accessible"]
+features = ["dark-mode", "seo", "no-framework"]
+
+[author]
+  name = "Seb Cachia"
+  homepage = "https://productskull.com"
+
+[module]
+  [module.hugoVersion]
+    min = "0.120.0"
