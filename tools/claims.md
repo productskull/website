@@ -1,4 +1,4 @@
-# What the site says about Bregma, and where to check it
+# What the public reads about Bregma, and where to check it
 
 Each line is a statement on the site that a release can make wrong. The skill `site-update` goes through all of them.
 Paths are in Bregma's repository. **A new statement on the site gets a line here in the same commit.**
@@ -32,3 +32,17 @@ Paths are in Bregma's repository. **A new statement on the site gets a line here
 | State | Mac and Linux, started from the terminal | `README.md` |
 | Pictures | Look like the app does now | `uv run tools/pictures.py`, then look |
 | Privacy page | The maker receives nothing from Bregma | `docs/SPEC.md` 7 (rule 11) |
+
+## On GitHub and PyPI
+
+`uv run tools/github.py` checks versions, links, commands and forbidden words. The rest has to be read.
+
+| Where | Says | Changed in |
+|---|---|---|
+| Bregma's README, also on PyPI | What it is, install, update, where data goes, state | Bregma's repository, **before** a release |
+| Picture in the README | Home | `docs/home.png` there |
+| Description, link and topics of `bregma` | The words of the site's opening | `gh api -X PATCH repos/productskull/bregma` |
+| Summary on PyPI | One line | `description` in Bregma's `pyproject.toml`, before a release |
+| Front page of the organisation | The words of the site's opening, links to the site | `profile/README.md` in `productskull/.github` |
+| Line and link of the organisation | The first line of Home | `gh api -X PATCH orgs/productskull` |
+| Preview pictures of `bregma` and `website` | The words of the opening, Home | Settings of each repository, only in the browser |

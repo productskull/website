@@ -4,9 +4,10 @@ A small Hugo site with its own theme. Everything in this repository is public, a
 
 | Do | With |
 |---|---|
-| Bring it up to date after a release of Bregma | The skill `.claude/skills/site-update/SKILL.md` |
+| Before and after a release of Bregma: its README, this site, the texts on GitHub | The skill `.claude/skills/site-update/SKILL.md` |
 | Look at it | `hugo server` |
 | Check it, old beside new | `uv run tools/check.py` |
+| Check GitHub and PyPI beside it | `uv run tools/github.py` |
 | Take the pictures of Bregma | `uv run tools/pictures.py` |
 
 1. **Every push to `main` goes live.** Only after the owner's yes. Push `main` by name, never `--all` or `--mirror`: a local branch may hold drafts.
