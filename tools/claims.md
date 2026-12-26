@@ -6,7 +6,7 @@ Paths are in Bregma's repository. **A new statement on the site gets a line here
 | On the page | Says | Check in |
 |---|---|---|
 | Opening, Home | Runs on your own computer, seen in the browser, the agent works with the same files | `README.md`; `docs/SPEC.md` 1 |
-| Opening, Home, State | Free and open source, Apache-2.0. Used by one person | `LICENSE`; `README.md`. **Ask the owner** whether others use it by now |
+| Opening, Home, State | Free and open source, Apache-2.0. Still early | `LICENSE`; `README.md` |
 | Tasks | One small file each, list or board, filters, own order, views to change and save | `docs/TASKS.md` 2, 5 |
 | Tasks | A backlog task moves up when it is due within seven days | `docs/TASKS.md` 3 |
 | Tasks | Mail that asks for something becomes a task, if set up. Changes nothing in the mailbox. The person decides the priority | `docs/MAIL.md` 1, 3; `docs/FETCH.md` |
@@ -27,7 +27,7 @@ Paths are in Bregma's repository. **A new statement on the site gets a line here
 | Try it | What is needed, the three commands, "get me started" | `README.md`, Install; `docs/SETUP.md` 2, 4. **Run them** in an empty home when they changed |
 | State | No code from others for now | `README.md`; `CONTRIBUTING.md` |
 | State | Version and month | `data/bregma.json` here, the only place |
-| State | What is in use, what is new and unproven | **Ask the owner.** No document knows it |
+| State | Early. Tasks came first, the wiki, meetings, the week and own tools are newer | `CHANGELOG.md` |
 | State | Missing: phone, Word files and recordings in the wiki, Windows | `docs/SPEC.md` 2 and 12; `docs/WIKI.md` 12; `README.md` |
 | State | Mac and Linux, started from the terminal | `README.md` |
 | Pictures | Look like the app does now | `uv run tools/pictures.py`, then look |

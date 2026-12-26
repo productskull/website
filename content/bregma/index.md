@@ -15,7 +15,7 @@ hero:
   cta_secondary:
     label: "Where your data goes"
     url: "#data"
-  note: "Free and open source (Apache-2.0), for Mac and Linux. Early, and used by one person so far: me."
+  note: "Free and open source (Apache-2.0), for Mac and Linux. Still early, so things change."
 shot:
   name: "shot-home"
   alt: "Bregma's Home page in the browser, with an overview of open tasks and the wiki"
@@ -173,9 +173,9 @@ bregma open ~/my-workspace
 {{% /split %}}
 {{% /section %}}
 
-{{% section id="state" tint="true" eyebrow="How far it is" title="What works and what is new" %}}
+{{% section id="state" tint="true" eyebrow="How far it is" title="Early, and in the open" %}}
 {{% split %}}
-I build Bregma for my own work, and so far I am the only one who uses it. I don't take code from others for now. But if you tried it, or you have the same problem and solved it differently, I'd like to hear from you.
+I build Bregma for my own work and share it as it grows. I don't take code from others for now. But if you try it, or you have the same problem and solved it differently, I'd like to hear from you.
 
 <p><a class="btn btn-outline" href="mailto:seb@froschlabs.com?subject=Bregma">Email me about Bregma</a></p>
 
@@ -186,9 +186,8 @@ I build Bregma for my own work, and so far I am the only one who uses it. I don'
 <div class="status-box">
 <dl class="facts">
 <dt>Version</dt><dd>{{< bregma version >}}, {{< bregma month >}}</dd>
-<dt>In use</dt><dd>Tasks and mail to tasks, with my own data since December 2026</dd>
-<dt>New</dt><dd>Wiki, meetings, the week and own tools. Built and tested with invented data, not yet proven in daily work</dd>
-<dt>Missing</dt><dd>Use on the phone, Word files and recordings in the wiki, Windows</dd>
+<dt>State</dt><dd>Early. Tasks came first; the wiki, meetings, the week and own tools are newer</dd>
+<dt>Not there yet</dt><dd>Use on the phone, Word files and recordings in the wiki, Windows</dd>
 <dt>Runs on</dt><dd>Mac and Linux. You start it from the terminal</dd>
 <dt>Licence</dt><dd>Apache-2.0. The <a href="https://github.com/productskull/bregma">code is on GitHub</a></dd>
 </dl>

@@ -15,7 +15,7 @@ After a release the site is checked against it. Most releases change little or n
 
 ## 2. Go through every claim
 
-`tools/claims.md` lists what the site says and where to check it. Go through **all** lines, not only those the changelog brings to mind: a release makes old sentences wrong more often than it needs new ones. One question is for the owner, because no document knows it: what is in daily use by now, and by whom.
+`tools/claims.md` lists what the site says and where to check it. Go through **all** lines, not only those the changelog brings to mind: a release makes old sentences wrong more often than it needs new ones. How many people use it and how well proven it is stays open on the page: it is not brought up, and nothing is claimed about it, unless the owner gives a fact.
 
 ## 3. Decide
 
