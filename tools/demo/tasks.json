@@ -1,0 +1,18 @@
+[
+  {"title": "Propose a price for a checked import", "priority": "critical", "status": "in-progress", "in": 3, "project": "import-pilot", "note": "- [x] Collect what clubs said about paying\n- [x] Compare with the time our team needs\n- [ ] Write two options\n- [ ] Ask Noor for her view"},
+  {"title": "Answer Noor about the date for new clubs", "priority": "critical", "in": 0, "project": "import-pilot"},
+  {"title": "Agree how failed rows are named with Tomas", "priority": "prioritized", "in": 9, "project": "import-pilot"},
+  {"title": "Read the three support mails about family members", "priority": "prioritized", "project": "member-import"},
+  {"title": "Legal review of the import terms", "priority": "prioritized", "status": "waiting", "waiting-on": "Kim Larsen", "in": "this week", "project": "import-pilot"},
+  {"title": "Numbers for the pilot, week 4", "priority": "prioritized", "status": "waiting", "waiting-on": "Ravi Osei", "in": "this week", "project": "import-pilot"},
+  {"title": "Date for the visit at Northfield", "priority": "backlog", "status": "waiting", "waiting-on": "Noor Haddad", "in": 13, "project": "import-pilot"},
+  {"title": "Write the goals for the court calendar", "priority": "prioritized", "status": "in-progress", "in": 10, "project": "court-calendar"},
+  {"title": "Book two clubs for calendar interviews", "priority": "backlog", "in": 6, "project": "court-calendar"},
+  {"title": "Update the help page for the import", "priority": "backlog", "in": 19, "project": "member-import"},
+  {"title": "Collect ideas for the club newsletter", "priority": "backlog", "project": "club-admin"},
+  {"title": "Check the wording of the reminder mail", "priority": "backlog", "in": -3, "project": "club-admin"},
+  {"title": "Send the pilot decision to all seven clubs", "priority": "prioritized", "project": "import-pilot", "done": true},
+  {"title": "Write up the interview with Maya Brandt", "priority": "prioritized", "project": "import-pilot", "done": true},
+  {"title": "Question from sales about payment data", "priority": "untriaged"},
+  {"title": "Invitation to speak at the club day", "priority": "untriaged", "in": 5}
+]

@@ -1,0 +1,118 @@
+{
+  "id": "20261226T201344232-s-09ae8a9d",
+  "at": "2026-12-26T20:13:28+01:00",
+  "state": "done",
+  "why": "",
+  "source": {
+    "id": "s-09ae8a9d",
+    "title": "Pilot check, week 3",
+    "date": "2026-12-17",
+    "from": "Noor Haddad",
+    "link": "",
+    "kind": "document",
+    "name": "pilot-check-week-3.md"
+  },
+  "summary": "Seven clubs remain after Harbour Rowing left, imports average 40 minutes against the 15-minute goal, and a failed-rows list is planned for 12.01.2027.",
+  "changes": [
+    {
+      "id": 1,
+      "page": "products/member-import.md",
+      "section": "Planned",
+      "kind": "added",
+      "old": "",
+      "new": "Tomas Lind's team will show failed rows in a list of their own, planned for 12.01.2027.",
+      "quote": "Tomas Lind's team will show failed rows in a list of their own. Planned for 12 January 2027.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Member import",
+      "about": "A feature of the booking app for bringing in the member list of a sports club."
+    },
+    {
+      "id": 2,
+      "page": "projects/import-pilot.md",
+      "section": "Status",
+      "kind": "replaced",
+      "old": "Eight clubs take part in the pilot of the member import.",
+      "new": "Seven clubs take part in the pilot of the member import.",
+      "quote": "Seven clubs still take part.",
+      "undone": false,
+      "old_refs": [
+        "s-51115679"
+      ],
+      "title": "Import pilot",
+      "about": "A pilot in which clubs try the member import of the booking app."
+    },
+    {
+      "id": 3,
+      "page": "projects/import-pilot.md",
+      "section": "Status",
+      "kind": "added",
+      "old": "",
+      "new": "Harbour Rowing left the pilot because its member list is in another system and cannot be exported.",
+      "quote": "Harbour Rowing left the pilot, because their member list is in another system and cannot be exported.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Import pilot",
+      "about": "A pilot in which clubs try the member import of the booking app."
+    },
+    {
+      "id": 4,
+      "page": "projects/import-pilot.md",
+      "section": "Status",
+      "kind": "added",
+      "old": "",
+      "new": "Five of the seven clubs have finished their import.",
+      "quote": "Five of the seven clubs have finished their import.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Import pilot",
+      "about": "A pilot in which clubs try the member import of the booking app."
+    },
+    {
+      "id": 5,
+      "page": "projects/import-pilot.md",
+      "section": "Results",
+      "kind": "added",
+      "old": "",
+      "new": "An import takes 40 minutes on average, so the goal of 15 minutes is not reached.",
+      "quote": "An import takes 40 minutes on average. The goal of 15 minutes is not reached.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Import pilot",
+      "about": "A pilot in which clubs try the member import of the booking app."
+    },
+    {
+      "id": 6,
+      "page": "projects/import-pilot.md",
+      "section": "Results",
+      "kind": "added",
+      "old": "",
+      "new": "Most of the import time goes into finding rows that failed.",
+      "quote": "Most of the time goes into finding rows that failed.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Import pilot",
+      "about": "A pilot in which clubs try the member import of the booking app."
+    },
+    {
+      "id": 7,
+      "page": "projects/import-pilot.md",
+      "section": "Who does what",
+      "kind": "added",
+      "old": "",
+      "new": "Noor Haddad asks to wait with new clubs until the list of failed rows is there.",
+      "quote": "Noor Haddad asks to wait with new clubs until the list of failed rows is there.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Import pilot",
+      "about": "A pilot in which clubs try the member import of the booking app."
+    }
+  ],
+  "not_taken": [],
+  "left_out": [],
+  "heard": [],
+  "conflicts": [],
+  "places": [],
+  "gone": [],
+  "seconds": 16
+}

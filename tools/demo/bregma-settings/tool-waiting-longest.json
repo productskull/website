@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-26T20:14:28+01:00",
+  "ok": true,
+  "why": "",
+  "card": {
+    "title": "Waiting longest",
+    "numbers": [
+      [
+        "Open",
+        "3"
+      ],
+      [
+        "Over a week",
+        "2"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Oldest first",
+        "rows": [
+          {
+            "text": "Legal review of the import terms",
+            "about": [
+              "19 days",
+              "Kim Larsen"
+            ]
+          },
+          {
+            "text": "Numbers for the pilot, week 4",
+            "about": [
+              "12 days",
+              "Ravi Osei"
+            ]
+          },
+          {
+            "text": "Date for the visit at Northfield",
+            "about": [
+              "4 days",
+              "Noor Haddad"
+            ]
+          }
+        ]
+      }
+    ],
+    "footer": "Counted from the tasks."
+  }
+}

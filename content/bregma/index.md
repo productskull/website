@@ -119,7 +119,7 @@ A tool runs only after your yes. If its files change, Bregma asks you again.
 <ul>
 <li>All your files: tasks, notes, sources and wiki pages</li>
 <li>The web page, which cannot be opened from another device</li>
-<li>No account, no tracking and no check for updates</li>
+<li>No account and no tracking. Bregma checks for updates only when you ask it to</li>
 </ul>
 <p class="feature-card-text">The Tasks page works completely without AI.</p>
 </div>
@@ -161,7 +161,7 @@ I build Bregma for my own work, and so far I am the only one who uses it. If you
 
 <div class="status-box">
 <dl class="facts">
-<dt>Version</dt><dd>0.13.0, December 2026</dd>
+<dt>Version</dt><dd>{{< bregma version >}}, {{< bregma month >}}</dd>
 <dt>In use</dt><dd>Tasks and mail to tasks, with my own data since December 2026</dd>
 <dt>New</dt><dd>Wiki, meetings, the week and own tools. Built and tested with invented data, not yet proven in daily work</dd>
 <dt>Missing</dt><dd>Use on the phone, Word files and recordings in the wiki, Windows</dd>
