@@ -33,7 +33,7 @@ OUT = SITE / ".check"
 LIVE = "https://productskull.com"
 LOOKS = [(w, name, mode) for w, name in ((390, "phone"), (1280, "wide")) for mode in ("light", "dark")]
 # Not on the site: the old spelling, em-dashes, words of the first version, things that are not offered
-WORDS = r"ProductSkull|—|pterion|kill switch|coaching|advising|picture follows"
+WORDS = r"ProductSkull|—|pterion|kill switch|coaching|advising|picture follows|[Nn]ot public yet"
 PART = 2000  # pixels in height of one picture for comparing
 
 

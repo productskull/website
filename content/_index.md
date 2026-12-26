@@ -17,7 +17,7 @@ spotlight:
   points:
     - "Your files stay in your folder. Only the parts with AI send text to Claude"
     - "Every line in the wiki leads to its source"
-    - "Early, and used by one person so far. Not public yet"
+    - "Free and open source. Early, and used by one person so far"
   cta:
     label: "What Bregma does"
     url: "/bregma/"

@@ -10,12 +10,12 @@ hero:
   title: "Tasks, notes and a wiki with sources, *in a folder you own*."
   lead: "Bregma is an app for product managers that runs on your own computer. You see your work in the browser, and your AI agent works with the same files, so you don't have to explain everything again in each new chat."
   cta_primary:
-    label: "Email me about Bregma"
-    url: "mailto:seb@froschlabs.com?subject=Bregma"
+    label: "Get it on GitHub"
+    url: "https://github.com/productskull/bregma"
   cta_secondary:
     label: "Where your data goes"
     url: "#data"
-  note: "Early, and used by one person so far: me. Not public yet, planned as open source (Apache-2.0)."
+  note: "Free and open source (Apache-2.0), for Mac and Linux. Early, and used by one person so far: me."
 shot:
   name: "shot-home"
   alt: "Bregma's Home page in the browser, with an overview of open tasks and the wiki"
@@ -149,11 +149,35 @@ If you want to use Bregma at work, check first what your employer allows you to 
 </div>
 {{% /section %}}
 
-{{% section id="state" eyebrow="How far it is" title="What works and what is new" %}}
+{{% section id="try" eyebrow="Try it" title="Three commands in the terminal" %}}
 {{% split %}}
-I build Bregma for my own work, and so far I am the only one who uses it. If you'd like to try it, or you have the same problem and solved it differently, I'd like to hear from you.
+You need a Mac or Linux and [uv](https://docs.astral.sh/uv/), a small program that installs Bregma. For the wiki and the skills you also need [Claude Code](https://claude.com/claude-code).
 
-<p><a class="btn btn-primary" href="mailto:seb@froschlabs.com?subject=Bregma">Email me about Bregma</a></p>
+The second command asks a few questions and shows what it will create before it writes anything. The third opens Bregma in your browser.
+
+After that, start Claude Code in the folder and say "get me started". It asks who you are and what you work on, and fills the wiki with you.
+
+<!--split-->
+
+```bash
+uv tool install bregma
+```
+
+```bash
+bregma setup ~/my-workspace
+```
+
+```bash
+bregma open ~/my-workspace
+```
+{{% /split %}}
+{{% /section %}}
+
+{{% section id="state" tint="true" eyebrow="How far it is" title="What works and what is new" %}}
+{{% split %}}
+I build Bregma for my own work, and so far I am the only one who uses it. I don't take code from others for now. But if you tried it, or you have the same problem and solved it differently, I'd like to hear from you.
+
+<p><a class="btn btn-outline" href="mailto:seb@froschlabs.com?subject=Bregma">Email me about Bregma</a></p>
 
 **The name:** the bregma is the point on top of the skull where the frontal and parietal bones meet. It is a place where things come together.
 
@@ -166,7 +190,7 @@ I build Bregma for my own work, and so far I am the only one who uses it. If you
 <dt>New</dt><dd>Wiki, meetings, the week and own tools. Built and tested with invented data, not yet proven in daily work</dd>
 <dt>Missing</dt><dd>Use on the phone, Word files and recordings in the wiki, Windows</dd>
 <dt>Runs on</dt><dd>Mac and Linux. You start it from the terminal</dd>
-<dt>Licence</dt><dd>Apache-2.0, when it is public</dd>
+<dt>Licence</dt><dd>Apache-2.0. The <a href="https://github.com/productskull/bregma">code is on GitHub</a></dd>
 </dl>
 </div>
 {{% /split %}}
