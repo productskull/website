@@ -1,0 +1,32 @@
+# What the site says about Bregma, and where to check it
+
+Each line is a statement on the site that a release can make wrong. The skill `site-update` goes through all of them.
+Paths are in Bregma's repository. **A new statement on the site gets a line here in the same commit.**
+
+| On the page | Says | Check in |
+|---|---|---|
+| Opening, Home | Runs on your own computer, seen in the browser, the agent works with the same files | `README.md`; `docs/SPEC.md` 1 |
+| Opening, Home, State | Used by one person. Not public, planned as Apache-2.0 | `README.md`, `LICENSE`; whether the repository and the package are public. **Ask the owner** |
+| Tasks | One small file each, list or board, filters, own order, views to change and save | `docs/TASKS.md` 2, 5 |
+| Tasks | A backlog task moves up when it is due within seven days | `docs/TASKS.md` 3 |
+| Tasks | Mail that asks for something becomes a task, if set up. Changes nothing in the mailbox. The person decides the priority | `docs/MAIL.md` 1, 3; `docs/FETCH.md` |
+| Wiki | Documents, notes, transcripts. A button starts it, Claude Code writes pages about people, projects, products | `docs/WIKI.md` 1, 2, 5, 9 |
+| Wiki | Every line leads to its source, one click opens it, originals stay unchanged | `docs/WIKI.md` 3, 4, 9 |
+| Wiki | The feed shows each change with the words behind it. Lines can be taken back or corrected | `docs/WIKI.md` 7, 9 |
+| Wiki | An agent reads the pages first | `bregma/setup/templates/en/AGENTS.md` |
+| Meetings and the week | Skills: a one-page cheat sheet, then tasks, decisions and open questions after a yes, three outcomes a week | `docs/SETUP.md` 4; `bregma/setup/templates/en/skill-*.md` |
+| Your own tools | An agent builds it, it shows up in Bregma, runs only after a yes, asks again when files change | `docs/TOOLS.md` 1, 4 |
+| How it works | Plain text files. The page opens only on that computer. Rules, skills and commands for the agent | `docs/SPEC.md` 1, 7 (rules 1 and 2) |
+| Where your data goes | No account, no tracking. Checks for updates only when asked to | `docs/SPEC.md` 7 (rule 11); `docs/UPDATE.md` 3 |
+| Where your data goes | The Tasks page works without AI | `README.md`; `docs/TASKS.md` |
+| Where your data goes | A wiki run sends the new document, the pages, `me.md` and `where-to-look.md`, only when started | `docs/WIKI.md` 5 (step 1), 11 |
+| Where your data goes | Mail to tasks sends the text of new mails, off until set up | `docs/MAIL.md` 2, 3 |
+| Where your data goes | Sync through git and the summary to Discord or Slack are off at first. A tool can do what its code does | `docs/SPEC.md` 7 (rule 11); `docs/TASKS.md` 9; `docs/SUMMARY.md` 1; `docs/TOOLS.md` 4 |
+| **Where your data goes** | **The list is complete.** Look for new ways out in every release | `docs/SPEC.md` 7 (rule 11); the table in `README.md` |
+| What it is not | No service, no team tool. The wiki needs Claude Code, the skills an agent | `README.md`; `docs/WIKI.md` 5 |
+| State | Version and month | `data/bregma.json` here, the only place |
+| State | What is in use, what is new and unproven | **Ask the owner.** No document knows it |
+| State | Missing: phone, Word files and recordings in the wiki, Windows | `docs/SPEC.md` 2 and 12; `docs/WIKI.md` 12; `README.md` |
+| State | Mac and Linux, started from the terminal | `README.md` |
+| Pictures | Look like the app does now | `uv run tools/pictures.py`, then look |
+| Privacy page | The maker receives nothing from Bregma | `docs/SPEC.md` 7 (rule 11) |

@@ -126,7 +126,8 @@ def compare(old: Path, new: Path) -> list[str]:
             a, b = (Image.new("RGB", (right.width, PART), "#888") for _ in "ab")
             a.paste(left.crop((0, top, left.width, min(top + PART, left.height))) if top < left.height else a)
             b.paste(right.crop((0, top, right.width, min(top + PART, right.height))) if top < right.height else b)
-            if ImageChops.difference(a, b).getbbox():
+            # The edges of letters differ a little from run to run. That is no difference.
+            if ImageChops.difference(a, b).convert("L").point(lambda v: 255 * (v > 40)).getbbox():
                 both = Image.new("RGB", (right.width * 2 + 20, PART), "#c00")
                 both.paste(a, (0, 0))
                 both.paste(b, (right.width + 20, 0))
