@@ -5,7 +5,7 @@ description: "Small tools for product managers, made by Seb Cachia. The first on
 hero:
   eyebrow: "Product Skull"
   title: "Small tools for *product managers*."
-  lead: "I'm Seb Cachia, a product manager, and I build the tools I miss in my own work. The first one is Bregma."
+  lead: "I'm Seb Cachia, a product manager. When I miss a tool in my own work I try to build it, and this is where I share the ones that might help you too. The first is Bregma."
 
 spotlight:
   page: "/bregma"

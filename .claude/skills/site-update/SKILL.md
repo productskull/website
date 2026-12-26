@@ -50,7 +50,7 @@ A new feature is no reason by itself. The page is for a product manager who has 
 ## 4. Change it
 
 1. `data/bregma.json`: version and month.
-2. The text, in the words of the page: short sentences, sentence case, no em-dashes, no big promises. Say what it does, and its limits in the same place.
+2. The text, by the owner's skill `brand-voice` if it is there, also for the README in step 0: plain words, sentences of different length, sentence case, no em-dashes, no big promises. Say what it does, and its limits in the same place.
 3. Pictures: `uv run tools/pictures.py`. **Take them in any case and look at them**, so that a change of the look is not missed. If they show the same as before apart from dates, take them back with `git restore content/bregma/shot-*.png`. When the script stops, the app has changed there: look at it and repair the script.
 4. The words on the share pictures are in `tools/share.json`, and `uv run tools/pictures.py --share` makes them.
 5. `tools/claims.md`, for every sentence that is new, changed or gone.

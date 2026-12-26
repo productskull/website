@@ -8,7 +8,7 @@ image: "/img/share-bregma.png"
 hero:
   eyebrow: "Bregma"
   title: "Tasks, notes and a wiki with sources, *in a folder you own*."
-  lead: "Bregma is an app for product managers that runs on your own computer. You see your work in the browser, and your AI agent works with the same files, so you don't have to explain everything again in each new chat."
+  lead: "Bregma is an app for product managers. It runs on your own computer and shows your work in the browser. Your AI agent works with the same files, so you can stop introducing it to your colleagues every time you open a new chat."
   cta_primary:
     label: "Get it on GitHub"
     url: "https://github.com/productskull/bregma"
@@ -22,12 +22,12 @@ shot:
   caption: "Home, with the tasks and the wiki at a glance. All data in the pictures is invented."
 ---
 
-{{% section eyebrow="The problem" title="Everything is somewhere else" %}}
+{{% section eyebrow="The problem" title="Where did we decide that?" %}}
 <div class="prose">
 
-Your tasks are in one tool, your notes in another and the decisions in a third. What people told you is in your head, or in a chat you can't find any more.
+Your tasks are in one tool and your notes in another. The decision you need is in a third, or in a chat you can't find any more, or only in your head.
 
-An AI assistant could help with a lot of this. But every new chat starts from zero, and you explain your people, your projects and last week's decision once more.
+An AI assistant could help if it knew any of this. Instead you open a new chat and explain the project, the people and last week's decision all over again.
 
 </div>
 {{% /section %}}

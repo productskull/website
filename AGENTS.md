@@ -14,4 +14,4 @@ A small Hugo site with its own theme. Everything in this repository is public, a
 2. **Only what is released is claimed.** `tools/claims.md` says where each statement can be checked.
 3. All data in pictures and examples is invented. No employer is named as user, customer or reason.
 4. Nothing is loaded from another host. No cookies, no tracking.
-5. Short sentences, sentence case, no em-dashes. "Product Skull" is two words, in addresses `productskull`.
+5. The wording follows the owner's skill `brand-voice`: concrete, joined sentences of different length, sentence case, no em-dashes. Without that skill, match the existing pages. "Product Skull" is two words, in addresses `productskull`.

@@ -3,7 +3,7 @@ title: "About"
 description: "What Product Skull is and who makes it."
 ---
 
-Product Skull is my personal project for tools that help with product work. I build what I miss in my own job, use it myself, and share it when it may help others. The first tool is [Bregma](/bregma/).
+Product Skull is where I share the tools I build for product work. They start as something I miss in my own job. If I use one myself and think it could help someone else, I put it here. The first is [Bregma](/bregma/).
 
 ## Who I am
 
