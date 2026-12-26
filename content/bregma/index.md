@@ -18,8 +18,8 @@ hero:
   note: "Free and open source (Apache-2.0), for Mac and Linux. Still early, so things change."
 shot:
   name: "shot-home"
-  alt: "Bregma's Home page in the browser, with an overview of open tasks and the wiki"
-  caption: "Home, with the tasks and the wiki at a glance. The company and all data in the pictures are invented."
+  alt: "Bregma's Home page in the browser, with an overview of open tasks, the outcomes of the week and the wiki"
+  caption: "Home, with the tasks, the week and the wiki at a glance. The company and all data in the pictures are invented."
 ---
 
 {{% section eyebrow="The problem" title="Where did we decide that?" %}}
@@ -36,7 +36,8 @@ An AI assistant could help if it knew any of this. Instead you open a new chat a
 {{% split %}}
 Each task is one small file. Bregma shows them as a list or a board, and you can filter them, put them in your own order and save the views you keep coming back to.
 
-- **You can put things off properly.** Leave a task in the backlog with a date, and it moves up by itself when it's due within seven days.
+- **You can put things off properly.** Leave a task in the backlog with a date, and it moves up by itself in the week before. The day you plan to work on something and the day it's due are two dates, so only a real deadline turns red.
+- **You can come back to a task cold.** Press a button and Claude Code tells you where it stands and what to do first, from its note and the files it names. Tasks that are clear already are left alone.
 - **Emails can become tasks.** If you set it up, Bregma reads your mailbox and turns emails that ask you for something into tasks. It changes nothing in the mailbox, and how important each one is stays your call.
 
 <!--split-->
@@ -66,7 +67,7 @@ Bregma comes with skills for Claude Code or a similar agent. You ask in your own
 
 - **Before a meeting,** it puts together a one-page cheat sheet about the people and topics from your notes, tasks and wiki.
 - **After a meeting,** you give it your notes or the transcript. It lists the tasks, decisions and open questions, and saves them once you say yes.
-- **Once a week,** you look back together, choose three outcomes for the next week and agree on what won't happen.
+- **Once a week,** you look back together, choose three outcomes for the next week and agree on what won't happen. The outcomes are on Home, with how far their tasks are.
 
 <!--split-->
 
@@ -127,6 +128,7 @@ A tool runs only once you've said yes, and Bregma asks again if its files change
 <h3 class="feature-card-title">Goes to Claude</h3>
 <ul>
 <li><strong>A wiki run</strong> sends the new document, your wiki pages and, if you keep them, your notes about yourself and about where to look things up. It runs only when you start it</li>
+<li><strong>A brief</strong> sends the task, the files that belong to it and your notes about yourself. It runs only when you start it, too</li>
 <li><strong>An agent</strong> such as Claude Code sends what it reads in the folder while it works for you. If you use an agent from another company, the text goes there instead</li>
 <li><strong>Mail to tasks</strong> sends the text of new emails from the mailbox you choose, each time it runs. It is off until you set it up</li>
 </ul>
@@ -145,13 +147,13 @@ If you want to use Bregma at work, check first what your employer allows you to 
 <div class="grid-3">
 <div class="feature-card"><h3 class="feature-card-title">Nothing to sign up for</h3><p class="feature-card-text">There's no online service behind Bregma, and I don't get your data.</p></div>
 <div class="feature-card"><h3 class="feature-card-title">Made for one person</h3><p class="feature-card-text">One person, one folder. Nobody else sees it unless you share it yourself.</p></div>
-<div class="feature-card"><h3 class="feature-card-title">You bring the AI</h3><p class="feature-card-text">The wiki needs Claude Code, with your own Claude account. Meetings, the week and building tools need it or a similar agent.</p></div>
+<div class="feature-card"><h3 class="feature-card-title">You bring the AI</h3><p class="feature-card-text">The wiki and the briefs need Claude Code, with your own Claude account. Meetings, the week and building tools need it or a similar agent.</p></div>
 </div>
 {{% /section %}}
 
 {{% section id="try" eyebrow="Try it" title="Three commands in the terminal" %}}
 {{% split %}}
-You need a Mac or Linux and [uv](https://docs.astral.sh/uv/), a small program that installs Bregma. For the wiki and the skills you also need [Claude Code](https://claude.com/claude-code).
+You need a Mac or Linux and [uv](https://docs.astral.sh/uv/), a small program that installs Bregma. For the wiki, the briefs and the skills you also need [Claude Code](https://claude.com/claude-code).
 
 The second command asks a few questions and shows you what it will create before it writes anything. The third opens Bregma in your browser.
 
@@ -186,7 +188,7 @@ I build Bregma for my own work and share it as it grows. I'm not taking code fro
 <div class="status-box">
 <dl class="facts">
 <dt>Version</dt><dd>{{< bregma version >}}, {{< bregma month >}}</dd>
-<dt>State</dt><dd>Early. Tasks came first; the wiki, meetings, the week and your own tools are newer</dd>
+<dt>State</dt><dd>Early. Tasks came first; the wiki, briefs, meetings, the week and your own tools are newer</dd>
 <dt>Not there yet</dt><dd>Use on the phone, Word files and recordings in the wiki, Windows</dd>
 <dt>Runs on</dt><dd>Mac and Linux. You start it from the terminal</dd>
 <dt>Licence</dt><dd>Apache-2.0. The <a href="https://github.com/productskull/bregma">code is on GitHub</a></dd>

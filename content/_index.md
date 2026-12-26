@@ -10,7 +10,7 @@ hero:
 spotlight:
   page: "/bregma"
   image: "shot-home"
-  alt: "Bregma's Home page in the browser, with an overview of open tasks and the wiki"
+  alt: "Bregma's Home page in the browser, with an overview of open tasks, the outcomes of the week and the wiki"
   eyebrow: "Bregma"
   title: "Tasks, notes and a wiki with sources, in a folder you own"
   text: "Bregma runs on your own computer and shows your work in the browser. Your AI agent works with the same files, so it can look up what you're working on."

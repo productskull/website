@@ -75,7 +75,7 @@ class Demo:
         self.run("setup", str(self.folder), "--name", "Meeting check", "--person", "Robin Ellis",
                  "--language", "en", "--theme", "skull-green", "--yes")
         shutil.copytree(DEMO, self.folder, dirs_exist_ok=True,
-                        ignore=shutil.ignore_patterns("tasks.json", "bregma-settings"))
+                        ignore=shutil.ignore_patterns("tasks.json", "week.md", "bregma-settings"))
         shutil.copytree(DEMO / "bregma-settings", self.folder / ".bregma", dirs_exist_ok=True)
         today = dt.date.today()
         sunday = today + dt.timedelta(days=6 - today.weekday())
@@ -91,6 +91,9 @@ class Demo:
                                        *options, text=task.get("note")))
             if task.get("done"):
                 self.run("task", "done", find_name(made), "--folder", str(self.folder))
+        year, week, _ = today.isocalendar()
+        outcomes = (DEMO / "week.md").read_text()
+        (self.folder / f"notes/{year}-W{week:02}-week.md").write_text(outcomes)
 
         self.settle()
 
