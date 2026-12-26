@@ -36,7 +36,7 @@ APP = SITE.parent / "bregma-app-live"
 SHOTS = {
     "shot-home": ("/", 1440, 510, None),
     "shot-tasks": ("/tasks", 1200, 540, None),
-    "shot-wiki": ("/wiki/pages/projects/import-pilot.md", 1200, 640, (217, 4, 983)),
+    "shot-wiki": ("/wiki/pages/projects/team-pilot.md", 1200, 640, (217, 4, 983)),
     "shot-feed": ("/wiki", 1200, 640, (217, 4, 800)),
 }
 
@@ -58,7 +58,7 @@ class Demo:
     """The invented workspace, with its own place for sign-ins, so nothing of the person's is touched."""
 
     def __init__(self, app: Path, home: Path):
-        self.app, self.folder = app, home / "club-booking"
+        self.app, self.folder = app, home / "meeting-check"
         self.env = {**os.environ, "BREGMA_STATE_DIR": str(home / "state")}
         self.env.pop("VIRTUAL_ENV", None)
 
@@ -72,7 +72,7 @@ class Demo:
         return done.stdout
 
     def make(self) -> None:
-        self.run("setup", str(self.folder), "--name", "Club booking", "--person", "Robin Ellis",
+        self.run("setup", str(self.folder), "--name", "Meeting check", "--person", "Robin Ellis",
                  "--language", "en", "--theme", "skull-green", "--yes")
         shutil.copytree(DEMO, self.folder, dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns("tasks.json", "bregma-settings"))

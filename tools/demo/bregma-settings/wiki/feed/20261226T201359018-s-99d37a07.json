@@ -1,0 +1,77 @@
+{
+  "id": "20261226T201359018-s-99d37a07",
+  "at": "2026-12-26T20:13:44+01:00",
+  "state": "done",
+  "why": "",
+  "source": {
+    "id": "s-99d37a07",
+    "title": "Decision: ten more teams after the button",
+    "date": "2026-12-21",
+    "from": "Robin Ellis",
+    "link": "",
+    "kind": "document",
+    "name": "decision-ten-more-teams-after-the-button.md"
+  },
+  "summary": "Robin Ellis and Noor Haddad decided that ten more teams join the pilot once the button is live, and the price is still open.",
+  "changes": [
+    {
+      "id": 1,
+      "page": "products/meeting-check.md",
+      "section": "Open points",
+      "kind": "added",
+      "old": "",
+      "new": "The price of the meeting check is still open, and Robin Ellis will make a proposal.",
+      "quote": "The price is still open. Robin Ellis makes a proposal.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Meeting check",
+      "about": "An app that says which meetings could have been an email."
+    },
+    {
+      "id": 2,
+      "page": "projects/team-pilot.md",
+      "section": "Decisions",
+      "kind": "added",
+      "old": "",
+      "new": "Robin Ellis and Noor Haddad decided that ten more teams join the pilot, but only after the button is live.",
+      "quote": "Ten more teams join the pilot, but only after the button is live.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 3,
+      "page": "projects/team-pilot.md",
+      "section": "Decisions",
+      "kind": "added",
+      "old": "",
+      "new": "The reason is that while flagged meetings take place anyway, more teams would mean more calls for Noor Haddad's team and no new insight.",
+      "quote": "while flagged meetings take place anyway, more teams would mean more calls for Noor Haddad's team and no new insight.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 4,
+      "page": "projects/team-pilot.md",
+      "section": "Decisions",
+      "kind": "added",
+      "old": "",
+      "new": "If people still save less than 60 minutes a week on 20.01.2027, the pilot stays at seven teams.",
+      "quote": "if people still save less than 60 minutes a week on 20 January 2027, the pilot stays at seven teams.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    }
+  ],
+  "not_taken": [],
+  "left_out": [],
+  "heard": [],
+  "conflicts": [],
+  "places": [],
+  "gone": [],
+  "seconds": 15
+}

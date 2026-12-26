@@ -1,0 +1,90 @@
+{
+  "id": "20261226T201328297-s-3e5ce24e",
+  "at": "2026-12-26T20:13:14+01:00",
+  "state": "done",
+  "why": "",
+  "source": {
+    "id": "s-3e5ce24e",
+    "title": "Interview with a team lead",
+    "date": "2026-12-09",
+    "from": "Robin Ellis",
+    "link": "",
+    "kind": "document",
+    "name": "interview-with-a-team-lead.md"
+  },
+  "summary": "New market page for team leads with the view of Maya Brandt: 31 meetings a week, a polite reason matters, and declining is worth paying for.",
+  "changes": [
+    {
+      "id": 1,
+      "page": "market/team-leads.md",
+      "section": "Maya Brandt, customer support",
+      "kind": "added",
+      "old": "",
+      "new": "Maya Brandt leads a team of 12 people in customer support.",
+      "quote": "Maya Brandt, team lead in customer support, 12 people.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team leads",
+      "about": "Team leads interviewed about their meetings and what they need from the meeting check."
+    },
+    {
+      "id": 2,
+      "page": "market/team-leads.md",
+      "section": "Maya Brandt, customer support",
+      "kind": "added",
+      "old": "",
+      "new": "Maya Brandt has 31 meetings in a normal week, and two of them are about having too many meetings.",
+      "quote": "Two of them are about having too many meetings.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team leads",
+      "about": "Team leads interviewed about their meetings and what they need from the meeting check."
+    },
+    {
+      "id": 3,
+      "page": "market/team-leads.md",
+      "section": "What she says",
+      "kind": "added",
+      "old": "",
+      "new": "Maya Brandt says: \"I don't mind the meeting. I mind finding out at the end what it was about.\"",
+      "quote": "\"I don't mind the meeting. I mind finding out at the end what it was about.\"",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team leads",
+      "about": "Team leads interviewed about their meetings and what they need from the meeting check."
+    },
+    {
+      "id": 4,
+      "page": "market/team-leads.md",
+      "section": "What she says",
+      "kind": "added",
+      "old": "",
+      "new": "Maya Brandt says she would pay for a version that declines for her.",
+      "quote": "She would pay for a version that declines for her.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team leads",
+      "about": "Team leads interviewed about their meetings and what they need from the meeting check."
+    },
+    {
+      "id": 5,
+      "page": "market/team-leads.md",
+      "section": "What she says",
+      "kind": "added",
+      "old": "",
+      "new": "Maya Brandt wants the reason for declining to sound polite.",
+      "quote": "She wants the reason to sound polite.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team leads",
+      "about": "Team leads interviewed about their meetings and what they need from the meeting check."
+    }
+  ],
+  "not_taken": [],
+  "left_out": [],
+  "heard": [],
+  "conflicts": [],
+  "places": [],
+  "gone": [],
+  "seconds": 14
+}

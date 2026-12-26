@@ -23,13 +23,14 @@ Paths are in Bregma's repository. **A new statement on the site gets a line here
 | Where your data goes | Mail to tasks sends the text of new mails, off until set up | `docs/MAIL.md` 2, 3 |
 | Where your data goes | Sync through git and the summary to Discord or Slack are off at first. A tool can do what its code does | `docs/SPEC.md` 7 (rule 11); `docs/TASKS.md` 9; `docs/SUMMARY.md` 1; `docs/TOOLS.md` 4 |
 | **Where your data goes** | **The list is complete.** Look for new ways out in every release | `docs/SPEC.md` 7 (rule 11); the table in `README.md` |
-| What it is not | No service, no team tool. The wiki needs Claude Code, the skills an agent | `README.md`; `docs/WIKI.md` 5 |
+| Good to know | No service, made for one person. The wiki needs Claude Code, the skills an agent | `README.md`; `docs/WIKI.md` 5 |
 | Try it | What is needed, the three commands, "get me started" | `README.md`, Install; `docs/SETUP.md` 2, 4. **Run them** in an empty home when they changed |
 | State | No code from others for now | `README.md`; `CONTRIBUTING.md` |
 | State | Version and month | `data/bregma.json` here, the only place |
 | State | Early. Tasks came first, the wiki, meetings, the week and own tools are newer | `CHANGELOG.md` |
 | State | Missing: phone, Word files and recordings in the wiki, Windows | `docs/SPEC.md` 2 and 12; `docs/WIKI.md` 12; `README.md` |
 | State | Mac and Linux, started from the terminal | `README.md` |
+| State, the name | The bregma is where the frontal and parietal bones meet, and often the zero point for positions in the brain. Often, not always: some atlases set the depth elsewhere | No release changes it. Papers on stereotaxic surgery |
 | Pictures | Look like the app does now | `uv run tools/pictures.py`, then look |
 | Privacy page | The maker receives nothing from Bregma | `docs/SPEC.md` 7 (rule 11) |
 

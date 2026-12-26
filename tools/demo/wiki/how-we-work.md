@@ -2,10 +2,14 @@
 
 As of 22.12.2026
 
-Teams, rhythms, tools and rules of the work on the club booking app.
+Teams, rhythms, tools and rules of the work on the meeting check.
 
 ## Teams
 
-- The club admin team has four engineers until the end of February 2027, then five. [^s-a2a8e854]
+- The team has four engineers until the end of February 2027, then five. [^s-15f23eb1]
 
-[^s-a2a8e854]: [Quarter plan for club admin, 22.12.2026](../sources/2026/12/2026-12-26-quarter-plan-for-club-admin/original.md)
+## Rhythms
+
+- The daily stand-up has a limit of 15 minutes, and the record is 22. [^s-15f23eb1]
+
+[^s-15f23eb1]: [Quarter plan for the meeting check, 22.12.2026](../sources/2026/12/2026-12-26-quarter-plan-for-the-meeting-check/original.md)

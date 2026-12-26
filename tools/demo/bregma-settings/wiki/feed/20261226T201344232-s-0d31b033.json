@@ -1,0 +1,118 @@
+{
+  "id": "20261226T201344232-s-0d31b033",
+  "at": "2026-12-26T20:13:28+01:00",
+  "state": "done",
+  "why": "",
+  "source": {
+    "id": "s-0d31b033",
+    "title": "Pilot check, week 3",
+    "date": "2026-12-17",
+    "from": "Noor Haddad",
+    "link": "",
+    "kind": "document",
+    "name": "pilot-check-week-3.md"
+  },
+  "summary": "Seven teams remain after the strategy team left, each person saves 40 minutes a week against the goal of two hours, and a button that sends the email instead is planned for 12.01.2027.",
+  "changes": [
+    {
+      "id": 1,
+      "page": "products/meeting-check.md",
+      "section": "Planned",
+      "kind": "added",
+      "old": "",
+      "new": "Tomas Lind's team will add a button that sends the email instead, planned for 12.01.2027.",
+      "quote": "Tomas Lind's team will add a button that sends the email instead. Planned for 12 January 2027.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Meeting check",
+      "about": "An app that says which meetings could have been an email."
+    },
+    {
+      "id": 2,
+      "page": "projects/team-pilot.md",
+      "section": "Status",
+      "kind": "replaced",
+      "old": "Eight teams take part in the pilot of the meeting check.",
+      "new": "Seven teams take part in the pilot of the meeting check.",
+      "quote": "Seven teams still take part.",
+      "undone": false,
+      "old_refs": [
+        "s-3fe86521"
+      ],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 3,
+      "page": "projects/team-pilot.md",
+      "section": "Status",
+      "kind": "added",
+      "old": "",
+      "new": "The strategy team left the pilot because all of its meetings were flagged.",
+      "quote": "The strategy team left the pilot, because all of its meetings were flagged.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 4,
+      "page": "projects/team-pilot.md",
+      "section": "Status",
+      "kind": "added",
+      "old": "",
+      "new": "The pilot's own kickoff was flagged too.",
+      "quote": "The kickoff of the pilot was flagged too.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 5,
+      "page": "projects/team-pilot.md",
+      "section": "Results",
+      "kind": "added",
+      "old": "",
+      "new": "Each person saves 40 minutes a week on average, so the goal of two hours is not reached.",
+      "quote": "Each person saves 40 minutes a week on average. The goal of two hours is not reached.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 6,
+      "page": "projects/team-pilot.md",
+      "section": "Results",
+      "kind": "added",
+      "old": "",
+      "new": "Most flagged meetings take place anyway, because nobody wants to be the one who cancels.",
+      "quote": "Most flagged meetings take place anyway, because nobody wants to be the one who cancels.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    },
+    {
+      "id": 7,
+      "page": "projects/team-pilot.md",
+      "section": "Who does what",
+      "kind": "added",
+      "old": "",
+      "new": "Noor Haddad asks to wait with new teams until the button is there.",
+      "quote": "Noor Haddad asks to wait with new teams until the button is there.",
+      "undone": false,
+      "old_refs": [],
+      "title": "Team pilot",
+      "about": "A pilot in which teams try the meeting check."
+    }
+  ],
+  "not_taken": [],
+  "left_out": [],
+  "heard": [],
+  "conflicts": [],
+  "places": [],
+  "gone": [],
+  "seconds": 16
+}

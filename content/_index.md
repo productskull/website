@@ -13,7 +13,7 @@ spotlight:
   alt: "Bregma's Home page in the browser, with an overview of open tasks and the wiki"
   eyebrow: "Bregma"
   title: "Tasks, notes and a wiki with sources, in a folder you own"
-  text: "Bregma is an app that runs on your own computer. You see your work in the browser, and your AI agent works with the same files."
+  text: "Bregma runs on your own computer and shows your work in the browser. Your AI agent works with the same files, so it can look up what you're working on."
   points:
     - "Your files stay in your folder. Only the parts with AI send text to Claude"
     - "Every line in the wiki leads to its source"
