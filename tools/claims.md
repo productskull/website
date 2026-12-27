@@ -23,6 +23,7 @@ Paths are in Bregma's repository. **A new statement on the site gets a line here
 | Where your data goes | The Tasks page works without AI | `README.md`; `docs/TASKS.md` |
 | Where your data goes | A wiki run sends the new document, the pages, `me.md` and `where-to-look.md`, only when started | `docs/WIKI.md` 5 (step 1), 11 |
 | Where your data goes | A brief sends the task, files picked by code and `me.md`, only when started | `docs/BRIEFS.md` 4; `docs/SPEC.md` 7 (rule 11) |
+| Where your data goes | An agent can look up what is open and the changes of seven days. The line with each message: page, task and names of changed files, off until set up | `docs/NOW.md` 1, 3, 4 |
 | Where your data goes | Mail to tasks sends the text of new mails, off until set up | `docs/MAIL.md` 2, 3 |
 | Where your data goes | Sync through git and the summary to Discord or Slack are off at first. A tool can do what its code does | `docs/SPEC.md` 7 (rule 11); `docs/TASKS.md` 9; `docs/SUMMARY.md` 1; `docs/TOOLS.md` 4 |
 | **Where your data goes** | **The list is complete.** Look for new ways out in every release | `docs/SPEC.md` 7 (rule 11); the table in `README.md` |

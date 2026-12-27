@@ -129,7 +129,8 @@ A tool runs only once you've said yes, and Bregma asks again if its files change
 <ul>
 <li><strong>A wiki run</strong> sends the new document, your wiki pages and, if you keep them, your notes about yourself and about where to look things up. It runs only when you start it</li>
 <li><strong>A brief</strong> sends the task, the files that belong to it and your notes about yourself. It runs only when you start it, too</li>
-<li><strong>An agent</strong> such as Claude Code sends what it reads in the folder while it works for you. If you use an agent from another company, the text goes there instead</li>
+<li><strong>An agent</strong> such as Claude Code sends what it reads in the folder while it works for you. It can also look up what you have open in Bregma and what you changed there in the last seven days. If you use an agent from another company, the text goes there instead</li>
+<li><strong>A line with each message</strong> tells Claude Code which page and task you have open and which files you changed, so you don't have to. It is off until you set it up</li>
 <li><strong>Mail to tasks</strong> sends the text of new emails from the mailbox you choose, each time it runs. It is off until you set it up</li>
 </ul>
 </div>
